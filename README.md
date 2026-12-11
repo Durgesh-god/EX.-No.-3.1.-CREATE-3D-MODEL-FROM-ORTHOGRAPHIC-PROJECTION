@@ -11,36 +11,71 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1. Create a NEW SKETCH by creating a CREATE NEW SKETCH. 
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+2. After creating a new sketch, create a sketch on the TOP VIEW. 
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3. Create a line of 40mm length and create an another line at the end of 
+the both the end of length created, create an another line of 52mm and 
+at the end of both the line create a line of 11m and at the end of them 
+create an another line of length 41mm and connect both the end of the 
+line by creating a line of length 18mm.(or) 
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+4. Create a RECTANGLE of breadth11mm and length 41mm.Following 
+create a RECTANGLE of length 11m and breadth 40mm. Then, create a 
+rectangle of breadth 11mm and length 41mm.
+Then
 
-5.	Use inspect feature to measure the dimensions of sketch.
+ <img width="1006" height="583" alt="image" src="https://github.com/user-attachments/assets/83f555e3-c3aa-49f3-b321-0cff2014e5a2" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+EXTRUDE the shape created into a 32mm and finish the sketch.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+<img width="445" height="457" alt="Screenshot 2026-12-09 105052" src="https://github.com/user-attachments/assets/cd4b2bb7-085f-43a2-997d-48c8c94eeb16" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
+5. Then, use the FILLET in the MODIFY option, then select the two edge 
+points of the extruded one and fillet/slice radius the shape of radius 
+16mm and finish it. 
 
-7.	Use extrude option to convert 3D model from sketch
+<img width="350" height="495" alt="Screenshot 2026-12-09 104814" src="https://github.com/user-attachments/assets/1a9d4313-fb2c-4865-a2b4-b86b5d3a6bf8" />**
 
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
+6. Then, select the  FRONT VIEW  of the shape,then in that view create a 
+CIRCLE of diameter 16mm at the center of the plane. 
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+7. After creating it, EXTRUDE the circle inside the shape and make it look 
+like a hole.
 
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
+<img width="1132" height="847" alt="Screenshot 2026-12-11 123446" src="https://github.com/user-attachments/assets/f62b5b6b-3f37-4103-9854-a9dd4c79fea4" />
+
+8. Then, select the LEFT VIEW of the plane, and in that plane create a 
+CIRCLE  at the center of the 18mm diameter plane and after creating it 
+at the center. 
+
+9. The next step is to EXTRUDE the circle into a 18mm and extrude it.
+
+<img width="728" height="137" alt="Screenshot 2026-12-11 085408" src="https://github.com/user-attachments/assets/f1b6ba8e-d2a8-4103-ae46-1782de2f30a2" />
+
+<img width="837" height="210" alt="Screenshot 2026-12-11 085249" src="https://github.com/user-attachments/assets/202f2189-14c4-4371-868d-90262e7475eb" />
+
+10. After finishing the sketch, switch to the drawing mode to plot the 
+sketch in ISO standard. 
+
+11. Use PROJECTED VIEW in the drawing mode to get the FRONT 
+VIEW, RIGHT VIEW and TOP VIEW of the given sketch. 
+
+12. Then, we plot the LINEAR, DIAMETER/RADIUS DIMENSIONS of 
+the given sketch using the PROJECTED VIEWS
+
+<img width="672" height="527" alt="Screenshot 2026-12-09 105101" src="https://github.com/user-attachments/assets/c38cb1a5-39bd-4726-a076-cdd48b50d28f" />
+
+<img width="692" height="492" alt="Screenshot 2026-12-11 092130" src="https://github.com/user-attachments/assets/435c8dd1-6837-41d4-b833-5e599fa752ac" />
+
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
+<img width="980" height="702" alt="Screenshot 2026-12-11 122642" src="https://github.com/user-attachments/assets/b9bc3c94-44cd-4938-9596-2dbb1d8eecba" />
+<img width="1086" height="770" alt="Screenshot 2026-12-11 122823" src="https://github.com/user-attachments/assets/9dd8d94b-1bcd-454b-b758-95834189495c" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
